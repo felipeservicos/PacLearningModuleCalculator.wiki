@@ -2,6 +2,9 @@
 # USER MANUAL
 # by Felipe Lopes
 
+This manual can be downloaded below:
+[PAC Learning Module Calculator EN.pdf](https://github.com/felipeservicos/PacLearningModuleCalculator/files/11926913/PAC.Learning.Module.Calculator.EN.pdf)
+
 
 ## INTRODUCTION
 
