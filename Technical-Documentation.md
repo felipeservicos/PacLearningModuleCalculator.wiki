@@ -31,9 +31,9 @@ Vue.js was used as the JavaScript framework and material design components for t
 Basically, the frontend consumes two endpoints to obtain information: "/runSimulations" and "/lowerBoundsSamplesBetweenAccuracyAndReliability".
 
 The dashboard is a fork of an existing template under the MIT license available at: https://github.com/creativetimofficial/vue-material-dashboard
-Credits: creativetimofficial
+**Credits: creativetimofficial**
 
-The dashboard was modified to meet the core module that performs the calculations.
+The dashboard was modified to meet the core module that performs the calculations was commited in this repository: https://github.com/felipeservicos/vue-material-dashboard
 
 **### In the Backend:**
 
