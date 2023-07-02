@@ -2,7 +2,9 @@
 ## TECHNICAL MANUAL
 ### by Felipe Lopes
 
-This document can be downloaded here.
+This document can be downloaded
+[Technical Manual PAC Learning Module Calculator EN.pdf](https://github.com/felipeservicos/PacLearningModuleCalculator/files/11928765/Technical.Manual.PAC.Learning.Module.Calculator.EN.pdf)
+
 
 ## MOTIVATION
 
