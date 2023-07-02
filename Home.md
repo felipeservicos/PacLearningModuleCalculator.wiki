@@ -11,6 +11,8 @@ In order to help mitigate these problems, the PAC Learning Module Calculator has
 
 Please feel free to suggest improvements!
 
+![image](https://github.com/felipeservicos/PacLearningModuleCalculator/assets/42394525/c53d1392-a229-479e-b801-84880f2faa79)
+
 
 ## Table of Contents
 
