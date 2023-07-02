@@ -50,6 +50,10 @@ As you can see, in addition to the "test" package for unit tests, the "controlle
 Below is the PAC Learning Module calculator with its expanded packages, showing the files that each one comprises:
 ![image](https://github.com/felipeservicos/PacLearningModuleCalculator/assets/42394525/f2328e09-6ae1-4bb5-b3b6-a6715ef93532)
 
+## CLASS DIAGRAM
+![Documentação](https://github.com/felipeservicos/PacLearningModuleCalculator/assets/42394525/adea3539-7374-4e9e-9c49-2d2a58c1cca3)
+
+
 ## FUNCTIONAL MODEL
 
 ### SERVICE PACKAGE
