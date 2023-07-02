@@ -4,6 +4,10 @@
 
 ## MOTIVATION
 
+With an increasing number of machine learning algorithms emerging, it is important to pay attention to learning capacity. Large volumes of data and misdimensioning of an algorithm can result in significant project costs, team time, reengineering, and training failures.
+
+In order to help mitigate these problems, the PAC Learning Module Calculator has been developed, which can suggest effective machine learning algorithms for your project.
+
 This application was created with the aim of enhancing already known techniques of sample complexity. The main objective is to provide decision support on the machine learning algorithm to be used.
 
 By analyzing the dataset characteristics, it is possible to understand the potential learning capacity as well as the minimum samples required for effective training of a specific model. Essentially, in PAC Learning (Probably Approximately Correct Learning), it allows for generalization of error through mathematical and statistical treatments. It is an object of study in information theory that allows, even without specific knowledge of the algorithm, to obtain the complexity of a given sample. The idea behind PAC Learning is to apply the concept of Vapnik Chervonenkis dimension, Haussler's theorem, and Rademacher noise absorption.
