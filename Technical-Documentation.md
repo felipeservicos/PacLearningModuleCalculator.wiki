@@ -2,6 +2,8 @@
 ## TECHNICAL MANUAL
 ### by Felipe Lopes
 
+This document can be downloaded here.
+
 ## MOTIVATION
 
 With an increasing number of machine learning algorithms emerging, it is important to pay attention to learning capacity. Large volumes of data and misdimensioning of an algorithm can result in significant project costs, team time, reengineering, and training failures.
@@ -141,3 +143,20 @@ A data scientist may not yet be familiar with their dataset and extract only a f
 
 For this scenario, the scientist can study the dataset more thoroughly, extract the maximum number of features, and express more characteristics of the model.
 
+# **FUNCTIONAL REQUIREMENTS**
+
+**[RF001]** Estimate the Vapnik Chervonenkis dimension for each machine learning model
+
+The system should calculate the VCDims based on the provided inputs.
+
+**[RF002]** Calculate the minimum sample size for a specific machine learning algorithm
+
+The system should calculate the minimum samples required for each ML algorithm.
+
+**[RF003]** Calculate the sample distribution given a range of accuracy and confidence for a specific machine learning algorithm
+
+The system should calculate the sample distribution matrix based on the algorithm type and interval.
+
+# **NON-FUNCTIONAL REQUIREMENTS**
+
+**[NF001]** The system requires at least 1GB of RAM to run.
